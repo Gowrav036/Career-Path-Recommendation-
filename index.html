@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Career Path Recommendation</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>🎯 Career Path Recommendation System</h1>
+    <p>Find the right career based on your interests and skills!</p>
+  </header>
+
+  <main>
+    <form id="careerForm">
+      <label>Name:</label>
+      <input type="text" id="name" required placeholder="Enter your name" />
+
+      <label>Favorite Subject:</label>
+      <select id="subject">
+        <option value="Math">Math</option>
+        <option value="Science">Science</option>
+        <option value="English">English</option>
+        <option value="Arts">Arts</option>
+      </select>
+
+      <label>Select Your Interests:</label>
+      <div class="checkbox-group">
+        <label><input type="checkbox" value="Coding" /> Coding</label>
+        <label><input type="checkbox" value="Design" /> Design</label>
+        <label><input type="checkbox" value="Data" /> Data</label>
+        <label><input type="checkbox" value="Security" /> Security</label>
+        <label><input type="checkbox" value="Writing" /> Writing</label>
+      </div>
+
+      <label>Skill Level (1-10):</label>
+      <input type="range" id="skill" min="1" max="10" value="5" />
+
+      <button type="submit">Get Recommendation</button>
+    </form>
+
+    <section id="result" class="hidden">
+      <h2>Recommended Career for <span id="userName"></span>:</h2>
+      <p id="careerOutput"></p>
+      <p id="careerDesc"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Career Recommender | Created by [Your Name]</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
